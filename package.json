@@ -6,12 +6,18 @@
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
   "exports": {
-    ".": { "types": "./dist/src/index.d.ts", "default": "./dist/src/index.js" }
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
   },
-  "files": ["dist/src", "src", "README.md"],
+  "files": [
+    "dist/src",
+    "src",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "prepare": "tsc -p tsconfig.json",
     "test": "tsc -p tsconfig.json && node --test dist/test/agente.test.js"
   },
   "devDependencies": {

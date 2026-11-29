@@ -68,6 +68,11 @@ console.log(formatStats(tournament({ game: mioGioco, newGame: (seme, rng) => nuo
 - **dimezzamento**: prova tutte le mosse e scarta via via la metà peggiore. Robusto con molte mosse.
 - **ismcts**: costruisce un albero di più mosse in avanti, rimescolando le informazioni nascoste a ogni giro. Più forte dove conta pianificare.
 
+## Sviluppo
+
+La cartella `dist/` (JavaScript già compilato) è nel repository, così chi installa la libreria non deve
+compilarla: dopo ogni modifica a `src/` lanciare `npm run build` e includere `dist/` nel commit.
+
 ## Esempi e test
 
 - `examples/nim.ts`: informazione completa (l'agente trova la mossa vincente).
